@@ -3,7 +3,7 @@
 
 ## En Son
 
-12/11 - [Sıvı ve Gaz Mekaniği - 4](https://burakbayramli.github.io/dersblog/phy/phy_030_flgas4/sivi_ve_gaz_mekanigi__4.html)
+3/12 - [Sıvı ve Gaz Mekaniği - 4](https://burakbayramli.github.io/dersblog/phy/phy_030_flgas4/sivi_ve_gaz_mekanigi__4.html)
 
 12/11 - [Kur Krizi Alarmı](https://burakbayramli.github.io/dersblog/sk/2026/11/currency-crisis-detector.html)
 

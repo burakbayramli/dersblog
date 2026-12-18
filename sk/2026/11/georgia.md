@@ -46,9 +46,9 @@ Iyi
 - Green Street
 - Hedonist 
 
+
 Denendi
 ---
-
 - Coffeetopia
 - Alibi
 - Sheraton Cafe
@@ -71,5 +71,31 @@ Denendi
 - FanFan (yok)
 - Black Cafe (yer -)
 
+Restoranlar
 
+Iyi
+---
+Heart of Batumi
+   - Chashushuli dana etli, mantarli
+Brasserie 1900
+   - Braised Beef
+Leuville
+   - Beef Stew with Puff Pastry Crust
+Aroma (Hint Restorani)
+   - Mutton Rogan Josh
+Bezh Mezh
+   - Beef Stragonoff
+Big Chefs Grand Mall
+   - Dolma
+   - Mercimek Corba
+Brut
+   - Cabbage Rolls with Beef
+
+Denendi
+---
+Namaste Indian Halal
+   - Servis yavas, et pismemis gelebilir
+Maharaj
+   - yer kotu, averaj yemek
+Spice Garden
 
